@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![24 Hours a day, 7 days a week. No Job is too big. No FEE is too big](./247.gif)
+
 <!--
 **magnayn/magnayn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
